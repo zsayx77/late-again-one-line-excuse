@@ -8,8 +8,8 @@ Standard library only, no dependencies.
 import os
 
 EXCUSE = (
-    "Sorry I'm late, my GPS rerouted me into a funeral procession "
-    "and overtaking the hearse felt rude."
+    "I got here on time, then realised I had driven to last year's "
+    "office and had to come back."
 )
 
 
